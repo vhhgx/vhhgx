@@ -2,12 +2,9 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%E6%89%AC%E7%81%B5+%2F+zephyrius;Full-Stack+%2F+Tools+Builder;API+%C2%B7+Gateway+%C2%B7+DevTools" alt="Typing SVG" />
 
-**热爱造工具的全栈开发者**
-
-折腾网关、代理、CLI 工具链 —— 让日常开发更顺滑的那种。
-
-[![Repos](https://img.shields.io/badge/Public%20Repos-20-181717?logo=github)](https://github.com/vhhgx?tab=repositories)
-[![npm](https://img.shields.io/badge/npm-fontiny-CB3837?logo=npm&logoColor=white)](https://www.npmjs.com/package/fontiny)
+[![Followers](https://img.shields.io/github/followers/vhhgx?style=flat-square&label=Followers&logo=github&labelColor=21262d&color=58a6ff)](https://github.com/vhhgx)
+[![Repos](https://img.shields.io/badge/dynamic/json?style=flat-square&label=Repos&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fvhhgx&logo=github&labelColor=21262d&color=58a6ff)](https://github.com/vhhgx?tab=repositories)
+[![npm](https://img.shields.io/badge/npm-fontiny-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/fontiny)
 
 </div>
 
@@ -15,15 +12,73 @@
 
 ## 🚀 精选项目
 
-| 项目 | 简介 | 技术栈 |
-| --- | --- | --- |
-| [**fontiny**](https://github.com/vhhgx/fontiny) ⭐13 | Node.js 字体处理 SDK & CLI：字体子集化、格式转换、SVG→iconfont、产物校验，已发布 npm | TypeScript · Node.js |
-| [**switch**](https://github.com/vhhgx/switch) ⭐8 | Claude Code CLI 多中转站自动故障转移网关：多账号切换、SSE 流式透传、余额监控 | Node.js · Koa3 |
-| [**translator**](https://github.com/vhhgx/translator) ⭐5 | 翻译工具 | Vue |
-| [**slidebox**](https://github.com/vhhgx/slidebox) ⭐2 | Android 应用 | Kotlin |
-| [**zephyr-kanban**](https://github.com/vhhgx/zephyr-kanban) ⭐1 | 看板应用 | TypeScript |
-| [**proxies**](https://github.com/vhhgx/proxies) | 代理工具实验场 | Rust |
-| [**agent-skills**](https://github.com/vhhgx/agent-skills) | AI Agent 技能集 | Python |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/vhhgx/fontiny">🔤 fontiny</a> <img src="https://img.shields.io/github/stars/vhhgx/fontiny?style=flat&label=stars&labelColor=21262d&color=58a6ff" /></h3>
+<sub>Node.js 字体处理 SDK & CLI：子集化、格式转换、SVG→iconfont、产物校验，已发布 npm</sub>
+<br>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />&nbsp;<img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white" />
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/vhhgx/switch">🔀 switch</a> <img src="https://img.shields.io/github/stars/vhhgx/switch?style=flat&label=stars&labelColor=21262d&color=58a6ff" /></h3>
+<sub>Claude Code CLI 多中转站自动故障转移网关：多账号切换、SSE 流式透传、余额监控</sub>
+<br>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />&nbsp;<img src="https://img.shields.io/badge/Koa3-33333d?style=flat-square&logo=koajs&logoColor=white" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/vhhgx/translator">🌐 translator</a> <img src="https://img.shields.io/github/stars/vhhgx/translator?style=flat&label=stars&labelColor=21262d&color=58a6ff" /></h3>
+<sub>翻译工具</sub>
+<br>
+<img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/vhhgx/slidebox">📱 slidebox</a> <img src="https://img.shields.io/github/stars/vhhgx/slidebox?style=flat&label=stars&labelColor=21262d&color=58a6ff" /></h3>
+<sub>Android 应用</sub>
+<br>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/vhhgx/zephyr-kanban">📋 zephyr-kanban</a> <img src="https://img.shields.io/github/stars/vhhgx/zephyr-kanban?style=flat&label=stars&labelColor=21262d&color=58a6ff" /></h3>
+<sub>看板应用</sub>
+<br>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/vhhgx/proxies">🛡️ proxies</a> <img src="https://img.shields.io/badge/experimenting-8b949e?style=flat" /></h3>
+<sub>代理工具实验场</sub>
+<br>
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/vhhgx/agent-skills">🤖 agent-skills</a> <img src="https://img.shields.io/badge/experimenting-8b949e?style=flat" /></h3>
+<sub>AI Agent 技能集</sub>
+<br>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+
+</td>
+<td width="50%"></td>
+</tr>
+</table>
 
 ## 🛠️ 技术栈
 
@@ -43,9 +98,6 @@
 ## 📊 GitHub 统计
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=vhhgx&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vhhgx&layout=compact&hide_border=true&langs_count=8" alt="Top Languages" height="165" />
 
 <img src="https://streak-stats.demolab.com?user=vhhgx&hide_border=true&locale=zh_Hans" alt="GitHub Streak" height="165" />
 
