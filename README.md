@@ -89,10 +89,18 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,nodejs,vue,nuxtjs,vite,tailwind,rust,python,kotlin,prisma,sqlite,docker&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=ts,nodejs,vue,nuxtjs,vite,tailwind,rust,python,kotlin,prisma,sqlite,docker&theme=light" alt="Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue,ts,js,nodejs,nuxt,vite,tailwind,java,rust,tauri,python,kotlin,prisma,sqlite,docker,express&perline=8&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=vue,ts,js,nodejs,nuxt,vite,tailwind,java,rust,tauri,python,kotlin,prisma,sqlite,docker,express&perline=8&theme=light" alt="Tech Stack" />
   </picture>
 </div>
+
+<p align="center">
+  <sub>
+    <strong>Frontend</strong>：Vue 3 · Nuxt · TypeScript · Vite · Tailwind CSS &nbsp;|&nbsp;
+    <strong>Backend &amp; Data</strong>：Node.js · Koa · Express · Java · Prisma · SQLite &nbsp;|&nbsp;
+    <strong>Desktop / Mobile / Infra</strong>：Rust · Tauri · Kotlin · Python · Docker
+  </sub>
+</p>
 
 ---
 
