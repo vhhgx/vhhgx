@@ -89,8 +89,8 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue,ts,js,nodejs,nuxt,vite,tailwind,java,rust,tauri,python,kotlin,prisma,sqlite,docker,express&perline=8&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=vue,ts,js,nodejs,nuxt,vite,tailwind,java,rust,tauri,python,kotlin,prisma,sqlite,docker,express&perline=8&theme=light" alt="Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue%2Cts%2Cjs%2Cnodejs%2Cnuxt%2Cvite%2Ctailwind%2Cjava%2Crust%2Ctauri%2Cpython%2Ckotlin%2Cprisma%2Csqlite%2Cdocker%2Cexpress&perline=8&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=vue%2Cts%2Cjs%2Cnodejs%2Cnuxt%2Cvite%2Ctailwind%2Cjava%2Crust%2Ctauri%2Cpython%2Ckotlin%2Cprisma%2Csqlite%2Cdocker%2Cexpress&perline=8&theme=light" alt="Tech Stack" />
   </picture>
 </div>
 
