@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm 扬灵 (zephyrius)
+# Hi, I'm 扬灵
 
 **Full-Stack &amp; AI Tools Builder** · 专注打造顺手的自托管工具、AI 工作流与开发者套件
 
@@ -60,22 +60,19 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/vhhgx/switch">switch</a></strong></p>
-      <p>Claude Code CLI 多中转站自动故障转移网关，支持多账号无感切换、SSE 流式透传与余额监控。</p>
-      <p><code>Node.js</code> <code>Koa 3</code> <code>Gateway</code> <code>SSE</code></p>
-    </td>
-    <td width="50%" valign="top">
       <p><strong><a href="https://github.com/vhhgx/translator">translator</a></strong></p>
       <p>可接入任意 AI 的跨端桌面翻译工具（Windows / Linux），纯手写 CSS 零 UI 框架，支持本地 llama-server 与任意 OpenAI 兼容后端。</p>
       <p><code>Vue 3</code> <code>Rust</code> <code>Tauri v2</code> <code>AI</code></p>
     </td>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/vhhgx/slidebox">slidebox</a></strong></p>
+      <p>原生 Kotlin 开发的轻量 Android 应用，注重流畅交互与移动端体验。</p>
+      <p><code>Kotlin</code> <code>Android</code> <code>Gradle</code></p>
+    </td>
   </tr>
 </table>
 
-> **More Labs**：
-> [`codex-usage`](https://github.com/vhhgx/codex-usage)（Nuxt 4 配额与 Token 用量面板） ·
-> [`slidebox`](https://github.com/vhhgx/slidebox)（Kotlin Android 应用） ·
-> [`agent-skills`](https://github.com/vhhgx/agent-skills)（AI Agent 技能集）
+> **More Labs**：[`agent-skills`](https://github.com/vhhgx/agent-skills)（AI Agent 技能集）
 
 ---
 
