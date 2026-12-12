@@ -11,9 +11,18 @@
 <a href="https://github.com/vhhgx?tab=repositories">Repositories</a> ·
 <a href="https://github.com/vhhgx/koi-mail">Koi Mail</a> ·
 <a href="https://github.com/vhhgx/zephyr-kanban">Zephyr Kanban</a> ·
-<a href="https://www.npmjs.com/package/fontiny">npm / fontiny</a>
+<a href="https://www.npmjs.com/package/fontiny">npm / fontiny</a> ·
+<a href="https://www.xiaohongshu.com/user/profile/5928da1b82ec3955f0963a1e">小红书</a>
 
 </div>
+
+---
+
+### 🧭 Focus · 近期关注与理念
+
+- **Local-First &amp; Self-Hosted** — 把高频刚需软件（邮箱、看板、翻译）做成数据留本地、零会员锁定的自托管工具。
+- **AI Agent &amp; MCP** — 探索让 Claude / Cursor / Codex 在最小权限护栏与人工确认机制下安全接入真实业务工作流。
+- **DevTools &amp; Craft** — 偏好零冗余依赖的 CLI / SDK、轻量跨端桌面端（Tauri / Rust）与克制顺手的交互细节。
 
 ---
 
@@ -87,9 +96,44 @@
 
 ---
 
+### 📊 Activity
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=vhhgx&hide_border=true&background=00000000&ring=D94E28&fire=D94E28&currStreakLabel=E6EDF3&sideLabels=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E&locale=zh_Hans" />
     <img src="https://streak-stats.demolab.com?user=vhhgx&hide_border=true&background=00000000&ring=D94E28&fire=D94E28&currStreakLabel=1F2328&sideLabels=656D76&currStreakNum=1F2328&sideNums=1F2328&dates=656D76&locale=zh_Hans" alt="GitHub Streak" height="150" />
   </picture>
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vhhgx&layout=compact&hide_border=true&bg_color=00000000&title_color=E6EDF3&text_color=8B949E&langs_count=6" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vhhgx&layout=compact&hide_border=true&bg_color=00000000&title_color=1F2328&text_color=656D76&langs_count=6" alt="Top Languages" height="150" />
+  </picture>
 </div>
+
+---
+
+### 💬 Connect &amp; Support
+
+- 📕 **小红书**：[**开发者扬灵**](https://www.xiaohongshu.com/user/profile/5928da1b82ec3955f0963a1e)（小红书号：`265065424`）— 持续分享独立开发、自托管工具与 AI 工作流实战
+- 💡 欢迎在任意项目里提 Issue 交流，如果这些作品帮到了你，点一个 ⭐ Star 就是最大的鼓励！
+
+<details>
+  <summary><strong>☕ 请我喝杯咖啡（微信 / 支付宝）</strong></summary>
+  <br />
+  <div align="center">
+    <table>
+      <tr>
+        <td align="center" valign="top">
+          <img src="./assets/wechat-pay.jpg" width="200" alt="微信赞赏" />
+          <br />
+          <sub>微信支付</sub>
+        </td>
+        <td align="center" valign="top">
+          <img src="./assets/alipay.jpg" width="200" alt="支付宝赞赏" />
+          <br />
+          <sub>支付宝</sub>
+        </td>
+      </tr>
+    </table>
+  </div>
+</details>
